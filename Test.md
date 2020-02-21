@@ -1,38 +1,69 @@
+[![Runbot Status](https://runbot.odoo-community.org/runbot/badge/flat/135/10.0.svg)](https://runbot.odoo-community.org/runbot/repo/github-com-oca-product-attribute-135)
+[![Build Status](https://travis-ci.org/OCA/product-attribute.svg?branch=10.0)](https://travis-ci.org/OCA/product-attribute)
+[![codecov](https://codecov.io/gh/OCA/product-attribute/branch/10.0/graph/badge.svg)](https://codecov.io/gh/OCA/product-attribute)
+
+Odoo Product Attribute
+======================
+
+Various addons related to attribute management for products.
+
+[//]: # (addons)
+
 Available addons
 ----------------
 addon | version | summary
 --- | --- | ---
-[project_budget](project_budget/) | 12.0.1.0.0 | Adds budget management to projects.
-[project_category](project_category/) | 12.0.1.0.0 | Project Types
-[project_custom_info](project_custom_info/) | 12.0.1.0.0 | Add custom info in projects
-[project_deadline](project_deadline/) | 12.0.1.0.0 | Start date and deadline of projects.
-[project_description](project_description/) | 12.0.1.0.0 | Add a description to projects
-[project_hr](project_hr/) | 12.0.1.0.1 | Link HR with project
-[project_key](project_key/) | 12.0.1.0.0 | Module decorates projects and tasks with Project Key
-[project_list](project_list/) | 12.0.1.0.0 | Projects list view
-[project_milestone](project_milestone/) | 12.0.1.0.0 | Project Milestones
-[project_parent_task_filter](project_parent_task_filter/) | 12.0.1.2.0 | Add a filter to show the parent tasks
-[project_purchase_link](project_purchase_link/) | 12.0.1.0.0 | Project Purchase Link
-[project_recalculate](project_recalculate/) | 12.0.1.0.0 | Project Recalculate
-[project_role](project_role/) | 12.0.3.0.0 | Project role-based roster
-[project_stage_closed](project_stage_closed/) | 12.0.1.0.0 | Make the Closed flag on Task Stages available without installing sale_service
-[project_stage_state](project_stage_state/) | 12.0.1.0.0 | Restore State attribute removed from Project Stages in 8.0
-[project_status](project_status/) | 12.0.1.1.1 | Project Status
-[project_stock_request](project_stock_request/) | 12.0.1.0.0 | Create stock requests from a projects and project tasks
-[project_tag](project_tag/) | 12.0.1.0.0 | Project Tags
-[project_task_add_very_high](project_task_add_very_high/) | 12.0.1.0.1 | Adds extra options 'High' and 'Very High' on tasks
-[project_task_code](project_task_code/) | 12.0.1.0.1 | Sequential Code for Tasks
-[project_task_default_stage](project_task_default_stage/) | 12.0.1.0.0 | Recovery default task stage projects from v8
-[project_task_dependency](project_task_dependency/) | 12.0.1.0.0 | Enables to define dependencies (other tasks) of a task
-[project_task_material](project_task_material/) | 12.0.1.0.0 | Record products spent in a Task
-[project_task_material_stock](project_task_material_stock/) | 12.0.1.0.0 | Create stock and analytic moves from record products spent in a Task
-[project_task_project_required](project_task_project_required/) | 12.0.1.0.0 | Set project on task as a mandatory field
-[project_task_pull_request](project_task_pull_request/) | 12.0.1.1.0 | Adds a field for a PR URI to project tasks
-[project_task_send_by_mail](project_task_send_by_mail/) | 12.0.1.0.0 | Send task report by email
-[project_template](project_template/) | 12.0.1.0.1 | Project Templates
-[project_template_milestone](project_template_milestone/) | 12.0.1.0.0 | Adds function to copy of milestones when creating a project from template
-[project_timeline](project_timeline/) | 12.0.1.2.0 | Timeline view for projects
-[project_timeline_hr_timesheet](project_timeline_hr_timesheet/) | 12.0.1.0.1 | Shows the progress of tasks on the timeline view.
-[project_timeline_task_dependency](project_timeline_task_dependency/) | 12.0.1.0.0 | Render arrows between dependencies.
-[project_timesheet_time_control](project_timesheet_time_control/) | 12.0.2.1.0 | Project timesheet time control
-[project_wbs](project_wbs/) | 12.0.1.1.0 | Apply Work Breakdown Structure
+[customer_pricing_in_product_view](customer_pricing_in_product_view/) | 10.0.1.0.0 | Display Customer Price in Product View
+[product_assortment](product_assortment/) | 10.0.1.0.0 | Adds the ability to manage products assortment
+[product_brand](product_brand/) | 10.0.1.0.0 | Product Brand Manager
+[product_categ_image](product_categ_image/) | 10.0.1.0.0 | Add image on product category
+[product_code_unique](product_code_unique/) | 10.0.1.0.0 | Set Product Internal Reference as Unique
+[product_country_restriction](product_country_restriction/) | 10.0.1.1.1 | Allows to define product restrictions country based
+[product_custom_info](product_custom_info/) | 10.0.1.0.0 | Add custom field in products
+[product_default_image](product_default_image/) | 10.0.1.0.0 | Apply default images to new and existing products.
+[product_dimension](product_dimension/) | 10.0.1.0.0 | Product Dimension
+[product_manufacturer](product_manufacturer/) | 10.0.1.0.0 | Product Manufacturers
+[product_multi_category](product_multi_category/) | 10.0.1.0.0 | Product - Many Categories
+[product_multi_image](product_multi_image/) | 10.0.1.0.0 | Multiple Images in Products
+[product_pricelist_tier](product_pricelist_tier/) | 10.0.1.0.0 | Extends pricelists with tiered pricing.
+[product_profile](product_profile/) | 10.0.1.0.0 | Allow to configure a product in 1 click
+[product_profile_example](product_profile_example/) | 10.0.1.0.1 | Product Profile Use Case
+[product_sequence](product_sequence/) | 10.0.1.0.0 | Product Sequence
+[product_service_duration](product_service_duration/) | 10.0.1.0.0 | Extends events and meetings with services.
+[product_special_type](product_special_type/) | 10.0.1.0.0 | Add a special type selection on products.
+[product_state](product_state/) | 10.0.1.0.0 | Module introducing a state field on product template
+[product_supplierinfo_for_customer](product_supplierinfo_for_customer/) | 10.0.3.0.1 | Allows to define prices for customers in the products
+[product_template_tags](product_template_tags/) | 10.0.1.0.0 | This addon allow to add tags on products
+[product_uom](product_uom/) | 10.0.1.0.0 | Provide missing uom
+[product_variant_inactive](product_variant_inactive/) | 10.0.1.0.0 | Product Variant Inactive
+[product_weight](product_weight/) | 10.0.1.0.0 | Allows to calculate products weight from its components.
+
+
+Unported addons
+---------------
+addon | version | summary
+--- | --- | ---
+[partner_custom_attributes](partner_custom_attributes/) | 0.1.0 (unported) | Partner Custom Attributes
+[product_attribute_multi_type](product_attribute_multi_type/) | 8.0.1.0.0 (unported) | Product attribute types
+[product_catalog_report](product_catalog_report/) | 1.0 (unported) | Product Catalog - Print Report of product catalog with product image
+[product_categ_attributes](product_categ_attributes/) | 0.1 (unported) | product_categ_attributes
+[product_custom_attributes](product_custom_attributes/) | 0.2.1 (unported) | product_custom_attributes
+[product_customer_code](product_customer_code/) | 1.0 (unported) | Add many Customers' Codes in product
+[product_electronic](product_electronic/) | 1.0 (unported) | Products Attributes & Manufacturers
+[product_gift](product_gift/) | 0.1 (unported) | product_gift
+[product_gtin](product_gtin/) | 8.0.1.1.0 (unported) | Product GTIN EAN8 EAN13 UPC JPC Support
+[product_icecat](product_icecat/) | 1.0 (unported) | Product Information Import from icecat
+[product_index](product_index/) | 1.0 (unported) | Manage indexes on products prices
+[product_listprice_upgrade](product_listprice_upgrade/) | 1.0 (unported) | Product listprice upgrade
+[product_lot_foundry](product_lot_foundry/) | 1.0 (unported) | Products Lot Foundry
+[product_multi_price](product_multi_price/) | 0.1 (unported) | product_multi_price
+[product_pricelist_fixed_price](product_pricelist_fixed_price/) | 8.0.1.0 (unported) | Fixed price in pricelists
+[product_prices_on_variant](product_prices_on_variant/) | 0.1 (unported) | product_prices_on_variant
+[product_qt](product_qt/) | 1.0 (unported) | Products & Pricelists - Define quality control and testing parameters in product
+[product_quick_stock_rule](product_quick_stock_rule/) | 0.1 (unported) | product_quick_stock_rule
+[product_search_reference](product_search_reference/) | 0.1 (unported) | Products Search Reference
+[product_series](product_series/) | 0.1 (unported) | Partner Product Series
+[product_size](product_size/) | 1.0 (unported) | Sizes of lots (width, length, thickness)
+[production_lot_custom_attributes](production_lot_custom_attributes/) | 0.1.1 (unported) | production_lot_custom_attributes
+
+[//]: # (end addons)
